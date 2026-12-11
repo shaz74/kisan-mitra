@@ -1,0 +1,237 @@
+{% extends 'layout.html' %}
+
+{% block body %}
+<style>
+	.harvestify-banner {
+  /* background: url('{{ url_for("static", filename="images/core.jpg") }}');
+   */
+background: url('https://images.unsplash.com/photo-1500382017468-9049fed747ef');
+  background-size: cover;
+  background-position: center;
+  padding: 7rem 0;
+  position: relative;
+}
+
+	.harvestify-banner-content {
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		min-height: 400px;
+		perspective: 1000px;
+	}
+
+	.harvestify-banner-info {
+		background: linear-gradient(135deg, rgba(10, 80, 40, 0.85), rgba(25, 120, 60, 0.85));
+		border-radius: 20px;
+		box-shadow: 0 8px 32px rgba(10,122,52,0.35), 0 1.5px 8px rgba(0,0,0,0.25);
+		padding: 2.5rem 3rem;
+		transform: rotateY(-8deg) scale(1.03);
+		transition: transform 0.4s cubic-bezier(.25,.8,.25,1), box-shadow 0.4s;
+		text-align: center;
+		max-width: 800px;
+		margin: 0 auto;
+	}
+	.harvestify-banner-info:hover {
+		transform: rotateY(0deg) scale(1.06);
+		box-shadow: 0 16px 48px rgba(10,122,52,0.45), 0 3px 16px rgba(0,0,0,0.3);
+	}
+
+.harvestify-overlay {
+  background: rgba(255,255,255,0.75);
+  padding: 4rem 0;
+}
+
+.harvestify-title {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #ffffff;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.harvestify-subtitle {
+  color: #e8f5e9;
+  font-weight: 600;
+	font-size: large;
+}
+
+.harvestify-questions {
+  background: rgba(255,255,255,0.15);
+  border-left: 5px solid #ffc107;
+  border-radius: 10px;
+  padding: 1.5rem 1.5rem 1.5rem 2rem;
+  margin-top: 1.5rem;
+  text-align: left;
+  backdrop-filter: blur(10px);
+}
+
+.harvestify-questions p {
+  color: #ffffff;
+  font-size: 1.2rem;
+  margin: 0.6rem 0;
+  font-weight: 500;
+}
+.core-value {
+  background: #ffffff;
+}
+
+.core-value h3 {
+  color: #0a7a34;
+  font-weight: 800;
+}
+
+.core-right p {
+  color: #1d3b2f;
+  line-height: 1.8;
+}
+.harvestify-services {
+  background: #f4fff4;
+}
+
+.harvestify-heading {
+  color: #0a7a34;
+  font-size: 2.2rem;
+  font-weight: bold;
+}
+
+.harvestify-services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.harvestify-service-card {
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.15);
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.harvestify-service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 15px 35px rgba(0,0,0,0.2);
+}
+
+.harvestify-service-image img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.harvestify-service-content h4 {
+  color: #0a7a34;
+  font-weight: 700;
+}
+
+.harvestify-service-content p {
+  color: #184d36;
+  font-weight: 500;
+}
+
+</style>
+<!-- banner -->
+<!-- Harvestify Banner -->
+<section class="harvestify-banner" id="home">
+	<div class="harvestify-banner-content">
+		<div class="harvestify-banner-info">
+			<h1 class="harvestify-title">{{ translations.home.title }}</h1>
+			<p class="harvestify-subtitle">{{ translations.home.intro }}</p>
+			<!-- <div style="width:12px;height:12px;background:#fff;border-radius:50%;margin:1rem auto;"></div> -->
+			<p class="harvestify-subtitle" style="margin-top: 1rem;"><b>👉🏻{{ translations.home.subtitle }}</b></p>
+			<p class="harvestify-subtitle"><strong>{{ translations.home.questions_title }}</strong></p>
+			<div class="harvestify-questions">
+				<p><b>{{ translations.home.q1 }}</b></p>
+				<p><b>{{ translations.home.q2 }}</b></p>
+				<p><b>{{ translations.home.q3 }}</b></p>
+				<p><b>{{ translations.home.q4 }}</b></p>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- //Harvestify Banner -->
+<!-- //banner -->
+
+<!-- core values -->
+<section class="core-value py-5">
+	<div class="container py-md-4">
+		<h3 class="heading mb-sm-5 mb-4 text-center"> {{ translations.home.about_title }}</h3>
+		<div class="row core-grids">
+			<div class="col-lg-6 core-left">
+				<img src="https://images.squarespace-cdn.com/content/v1/557fc1b4e4b0be4907177aa4/1598584817645-6JVA1QANS7FYBRG0J9X4/image-asset.jpeg" class="img-fluid" alt="" />
+			</div>
+			<div class="col-lg-6 core-right">
+				<h3 class="mt-4">Improving Agriculture, Improving Lives, Cultivating Crops To Make Farmers Increase
+					Profit.</h3>
+				<p class="mt-3"><b>{{ translations.home.about_text }}</b></p>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- //core values -->
+
+<!-- Products & Services -->
+<!-- Products & Services -->
+<section class="harvestify-services py-5">
+	<div class="harvestify-container py-md-5">
+		<h3 class="harvestify-heading mb-sm-5 mb-4 text-center">{{ translations.home.services_title }}</h3>
+		<div class="harvestify-services-grid">
+			<!-- Crop Service -->
+			<div class="harvestify-service-card">
+				<div class="harvestify-service-image">
+					<img src="{{ url_for('static', filename='images/s3.jpg') }}" alt="Crop Service" />
+				</div>
+				<a href="{{ url_for('crop_recommend') }}" class="harvestify-service-link">
+					<div class="harvestify-service-content">
+						<h4>{{ translations.home.crop_service }}</h4>
+						<p><b>{{ translations.home.crop_desc }}</b></p>
+					</div>
+				</a>
+			</div>
+
+			<!-- Fertilizer Service -->
+			<div class="harvestify-service-card">
+				<div class="harvestify-service-image">
+					<img src="{{ url_for('static', filename='images/s2.jpg') }}" alt="Fertilizer Service" />
+				</div>
+				<a href="{{ url_for('fertilizer_recommendation') }}" class="harvestify-service-link">
+					<div class="harvestify-service-content">
+						<h4>{{ translations.home.fertilizer_service }}</h4>
+						<p><b>{{ translations.home.fertilizer_desc }}</b></p>
+					</div>
+				</a>
+			</div>
+
+			<!-- Disease Service -->
+			<div class="harvestify-service-card">
+				<div class="harvestify-service-image">
+					<img src="{{ url_for('static', filename='images/s4.jpg') }}" alt="Disease Service" />
+				</div>
+				<a href="{{ url_for('disease_prediction') }}" class="harvestify-service-link">
+					<div class="harvestify-service-content">
+						<h4>{{ translations.home.disease_service }}</h4>
+						<p><b>{{ translations.home.disease_desc }}</b></p>
+					</div>
+				</a>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- //Products & Services -->
+<!-- //Products & Services -->
+
+
+<!-- Creating custom grid and hover effect
+<section>
+<div class="col-lg-3 col-md-4 col-sm-6 col-xs-12">
+    <div class="hovereffect">
+        <img class="img-responsive" src="images/s2.jpg" alt="">
+        <div class="overlay">
+           <h2>Hover effect 1</h2>
+           <a class="info" href="#">link here</a>
+        </div>
+    </div>
+</div> -->
+
+</html>
+
+{% endblock %}

@@ -1,0 +1,215 @@
+/* ----------------------------------------------------------
+   GLOBAL BASE STYLE (applies to ALL pages)
+---------------------------------------------------------- */
+
+html, body {
+    margin: 0;
+    padding: 0;
+    background: #f7fff7;
+    font-family: 'Thasadith', sans-serif;
+    color: #1d3b2f;
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+    transition: 0.3s ease;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+}
+
+p {
+    margin: 0;
+    font-size: 17px;
+    line-height: 1.7em;
+    color: #2a3d32;
+    letter-spacing: 0.5px;
+    font-weight: 500;
+}
+
+/* ----------------------------------------------------------
+   NAVBAR — Bright Theme
+---------------------------------------------------------- */
+.navbar {
+    background: #ffffff !important;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    padding: 12px 0;
+}
+
+.navbar-brand img {
+    height: 65px;
+    border-radius: 8px;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: #0a7a34 !important;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 10px 15px;
+    transition: 0.3s ease-in-out;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .active>.nav-link {
+    color: #12843c !important;
+    text-shadow: 0px 0px 4px rgba(18,132,60,0.2);
+}
+
+/* ----------------------------------------------------------
+   FOOTER — Bright Theme
+---------------------------------------------------------- */
+footer {
+    background: linear-gradient(135deg, #0a7a34 0%, #145a32 50%, #1d7a47 100%);
+    padding: 3rem 0;
+    border-top: 5px solid #ffc107;
+    text-align: center;
+    color: #ffffff;
+    box-shadow: 0 -4px 15px rgba(10,122,52,0.2);
+}
+
+footer .logo2 a {
+    font-size: 34px;
+    font-weight: 700;
+    color: #ffc107;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+}
+
+footer p {
+    font-weight: 600;
+    color: #e8f5e9;
+    letter-spacing: 0.5px;
+}
+
+/* ----------------------------------------------------------
+   HOMEPAGE — Banner Section
+---------------------------------------------------------- */
+.harvestify-banner {
+    background: url('../images/core.jpg') center/cover no-repeat;
+    position: relative;
+    padding: 6rem 0;
+}
+
+.harvestify-overlay {
+    background: rgba(255,255,255,0.75);
+    padding: 4rem 0;
+}
+
+.harvestify-title {
+    font-size: 3.3rem;
+    font-weight: 800;
+    color: #0a7a34;
+    text-align: center;
+}
+
+.harvestify-subtitle {
+    text-align: center;
+    color: #144d2a;
+    font-weight: 600;
+}
+
+.harvestify-questions {
+    background: #ffffff;
+    border-left: 4px solid #0a7a34;
+    border-radius: 6px;
+    padding: 1rem 1.3rem;
+    display: inline-block;
+    margin-top: 1rem;
+}
+
+.harvestify-questions p {
+    font-size: 1.15rem;
+    padding: 3px 0;
+}
+
+/* ----------------------------------------------------------
+   ABOUT SECTION
+---------------------------------------------------------- */
+.core-value {
+    background: #ffffff;
+    padding: 4rem 0;
+}
+
+.core-value h3 {
+    color: #0a7a34;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.core-right h3 {
+    color: #0a7a34;
+    font-size: 1.5rem;
+}
+
+.core-right p {
+    color: #335b44;
+    line-height: 1.6;
+}
+
+/* ----------------------------------------------------------
+   SERVICES SECTION (Bright Theme)
+---------------------------------------------------------- */
+.harvestify-services {
+    background: #f2fff2;
+    padding: 4rem 0;
+}
+
+.harvestify-heading {
+    color: #0a7a34;
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 3rem;
+}
+
+.harvestify-services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.harvestify-service-card {
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.harvestify-service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.15);
+}
+
+.harvestify-service-image img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.harvestify-service-content {
+    padding: 20px;
+    text-align: center;
+}
+
+.harvestify-service-content h4 {
+    color: #0a7a34;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.harvestify-service-content p {
+    color: #335b44;
+    font-size: 0.95rem;
+}
+
+/* ----------------------------------------------------------
+   RESPONSIVE
+---------------------------------------------------------- */
+@media(max-width: 768px){
+    .harvestify-title { font-size: 2.5rem; }
+    .harvestify-questions p { font-size: 1rem; }
+}

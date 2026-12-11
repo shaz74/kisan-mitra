@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environments
+.env
+.env.*
+venv/
+.venv/
+env/
+
+# Duplicate copy of the disease model at the repo root; the app loads the one
+# in app/models/. Regenerate from the notebook if you need it.
+/models/plant_disease_model.pth
+
+# OS
+.DS_Store
+Thumbs.db
